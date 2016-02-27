@@ -27,6 +27,6 @@ The code is written in Python, and is in the ThresholdCryptography folder: https
 # Important Notes
 1.	Steps 1-7 should take very little time because it’s O(n) (number of parties)
 2.	Voting can only begin after step 7, when there are at least t published commitments
-3.	Each party must keep a single group member as a safe secret for the duration of the voting. We should probably save it to disk or something…
+3.	Each party must keep a single group member as a safe secret for the duration of the voting.
 4.	Step 10 can take a long time – it’s O(number of votes) for every party . Can be done in parallel. It’s best that each party send all its data at once to the BB.
 5.	Step 11 can take a long time - it’s O(n * number of votes), but the computation only happens locally on the BB.
