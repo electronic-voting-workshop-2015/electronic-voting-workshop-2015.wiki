@@ -6,7 +6,7 @@ We use the threshold system described in http://moodle.tau.ac.il/pluginfile.php/
 
 
 # Basic Workflow
-1.	Each of the n parties are 
+1.	Each of the n parties are initialized:
     1.	Group 
     2.	g - Group 
     3.	n – number of parties
