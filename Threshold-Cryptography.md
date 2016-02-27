@@ -2,7 +2,7 @@
 We use the threshold system described in http://moodle.tau.ac.il/pluginfile.php/217242/mod_resource/content/1/Tomer.pdf, with the following modifications:
 
 1. The underlying group is an Elliptic Curve group with parameters recommended by NIST: http://csrc.nist.gov/groups/ST/toolkit/documents/dss/NISTReCur.pdf
-2. Part 3 in the key generation process is done by converting the value of the polynomial (an integer) to an Elliptic Curve group member using the method described in https://eprint.iacr.org/2013/373.pdf part 2.4. The group member is then encrypted using ElGamal method with the public key of the other party.
+2. Part 3 in the key generation process is done by converting the value of the polynomial (an integer) to an Elliptic Curve group member using the probabilistic method described in https://eprint.iacr.org/2013/373.pdf part 2.4. The method encodes the integer as 2 different group members. The group members are then encrypted using ElGamal method with the public key of the other party, and published to the Bulletin Board.
 
 
 # Basic Workflow
