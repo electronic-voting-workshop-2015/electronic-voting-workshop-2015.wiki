@@ -8,7 +8,7 @@ We use the threshold system described in http://moodle.tau.ac.il/pluginfile.php/
 # Basic Workflow
 1.	Each of the n parties are initialized:
     1.	Group 
-    2.	g - Group 
+    2.	g - Group generator
     3.	n – number of parties
     4.	p – threshold
     5.	party id – number from 0 to n-1
