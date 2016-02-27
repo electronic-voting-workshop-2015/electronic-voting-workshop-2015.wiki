@@ -4,6 +4,7 @@ We use the threshold system described in http://moodle.tau.ac.il/pluginfile.php/
 1. The underlying group is an Elliptic Curve group with parameters recommended by NIST: http://csrc.nist.gov/groups/ST/toolkit/documents/dss/NISTReCur.pdf
 2. Part 3 in the key generation process is done securely by converting the value of the polynomial (an integer) to an Elliptic Curve group member using the probabilistic method described in https://eprint.iacr.org/2013/373.pdf part 2.4. The method encodes the integer as 2 different group members. The group members are then encrypted using ElGamal method with the public key of the other party, and published to the Bulletin Board.
 
+The code is written in Python, and is in the ThresholdCryptography folder: https://github.com/electronic-voting-workshop-2015/electronic-voting-workshop-2015/tree/master/ThresholdCryptography
 
 # Basic Workflow
 1.	Each of the n parties are initialized:
