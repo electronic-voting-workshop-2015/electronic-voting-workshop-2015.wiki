@@ -28,4 +28,4 @@ We use the threshold system described in http://moodle.tau.ac.il/pluginfile.php/
 2.	Voting can only begin after step 7, when there are at least t published commitments
 3.	Each party must keep a single group member as a safe secret for the duration of the voting. We should probably save it to disk or something…
 4.	Step 10 can take a long time – it’s O(number of votes) for every party . Can be done in parallel. It’s best that each party send all its data at once to the BB.
-5.	Step 11 can take a long time 0 it’s O(n * number of votes), but the computation only happens locally on the BB.
+5.	Step 11 can take a long time - it’s O(n * number of votes), but the computation only happens locally on the BB.
