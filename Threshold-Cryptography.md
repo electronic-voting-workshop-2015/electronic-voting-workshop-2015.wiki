@@ -33,7 +33,7 @@ The code is written in Python, and is in the ThresholdCryptography folder: https
 
 # Instructions
 ## Setting up
-On Windows: download and install the latest version of Python 3 from https://www.python.org/downloads/
+On Windows: download and install the latest version of Python 3 from https://www.python.org/downloads/ <br/>
 On Linux: verify python 3 is installed by entering python3 on the command line (enter quit() to exit from the python shell)
 
 Download to a local directory the files from the ThresholdCryptography folder
