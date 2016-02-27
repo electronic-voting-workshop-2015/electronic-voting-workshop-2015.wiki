@@ -30,3 +30,12 @@ The code is written in Python, and is in the ThresholdCryptography folder: https
 3.	Each party must keep a single group member as a safe secret for the duration of the voting.
 4.	Step 10 can take a long time – it’s O(number of votes) for every party . Can be done in parallel. It’s best that each party send all its data at once to the BB.
 5.	Step 11 can take a long time - it’s O(n * number of votes), but the computation only happens locally on the BB.
+
+# Instructions
+## Setting up
+On Windows: download and install the latest version of Python 3 from https://www.python.org/downloads/
+On Linux: verify python 3 is installed by entering python3 on the command line (enter quit() to exit from the python shell)
+
+Download to a local directory the files from the ThresholdCryptography folder
+
+## Running as a party of the threshold system
