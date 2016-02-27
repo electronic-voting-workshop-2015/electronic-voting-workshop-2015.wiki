@@ -6,7 +6,7 @@ We use the threshold system described in http://moodle.tau.ac.il/pluginfile.php/
 
 The code is written in Python, and is in the ThresholdCryptography folder: https://github.com/electronic-voting-workshop-2015/electronic-voting-workshop-2015/tree/master/ThresholdCryptography
 
-# Basic Workflow
+# High Level Workflow
 1.	Each of the n parties are initialized:
     1.	Group 
     2.	g - Group generator
@@ -24,7 +24,7 @@ The code is written in Python, and is in the ThresholdCryptography folder: https
 10.	Each party publishes to the BB a commitment and a ZKP for every message
 11.	For every message, the BB verifies at least t parties have a valid commitment and ZKP, and for each message the BB computes the decrypted message using a set of t commitments
 
-# Important Notes
+# Notes
 1.	Steps 1-7 should take very little time because it’s O(n) (number of parties)
 2.	Voting can only begin after step 7, when there are at least t published commitments
 3.	Each party must keep a single group member as a safe secret for the duration of the voting.
