@@ -102,7 +102,7 @@ $ wget -q --header "Content-Type: application/json" --post-data='{"ballot_box": 
 Example of retrieving the votes:
 ```
 To get ALL votes in the BB, perform: 
-$ wget -q  -O- http://localhost:4567/getBBVotes/**-1**
+$ wget -q  -O- http://localhost:4567/getBBVotes/-1
 
 Response:
 [{"id":1,"vote_value":"123456","ballot_box":10,"serial_number":23456,"race_id":1},{"id":2,"vote_value":"538495","ballot_box":10,"serial_number":23456,"race_id":2},{"id":3,"vote_value":"4562","ballot_box":10,"serial_number":23456,"race_id":3}]
