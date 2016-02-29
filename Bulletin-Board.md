@@ -117,11 +117,11 @@ Response:
 # Sending and retrieving ZKP
 ZKP process:
   1. party_id i performs:
-    1. Retrieve all votes (or votes per race - TBD).
-    2. Calculate zkp for a vote (vote_id x).
-    3. Publish the calculated zkp of vote_id x to the BB with other relevant information (see example).
+  2. Retrieve all votes (or votes per race - TBD).
+  3. Calculate zkp for a vote (vote_id x).
+  4. Publish the calculated zkp of vote_id x to the BB with other relevant information (see example).
 
-Each party repeats steps 1.i-1.iii for each vote in the BB.
+Each party repeats steps 3-4 for each vote in the BB.
 
 
 Example of posting ZKP to the BB:
