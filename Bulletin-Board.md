@@ -81,7 +81,7 @@ this will launch a webserver listening on port 4567
 Here's a small example of publishing commits and then retrieving the data:
 
 ```
-$ wget -q --header "Content-Type: application/json" --post-data='{"content":{"party_id":5,"t":7,"commitment":[56,88]}}'  -O- http://localhost:4567/publishCommitment
+$ wget -q --header "Content-Type: application/json" --post-data='{"content":{"party_id":5,"t":7,"[b]-1[\b]commitment":[56,88]}}'  -O- http://localhost:4567/publishCommitment
 
 $ wget -q --header "Content-Type: application/json" --post-data='{"content":{"party_id":8,"t":17,"commitment":[40,90]}}'  -O- http://localhost:4567/publishCommitment
 
@@ -107,8 +107,8 @@ $ wget -q  -O- http://localhost:4567/getBBVotes/**-1**
 Response:
 [{"id":1,"vote_value":"123456","ballot_box":10,"serial_number":23456,"race_id":1},{"id":2,"vote_value":"538495","ballot_box":10,"serial_number":23456,"race_id":2},{"id":3,"vote_value":"4562","ballot_box":10,"serial_number":23456,"race_id":3}]
 
-To get votes from a specific race, perform: 
-$ wget -q  -O- http://localhost:4567/getBBVotes/**2**
+To get votes from a specific race (for example race_id 2), perform: 
+$ wget -q  -O- http://localhost:4567/getBBVotes/2
 
 Response:
 [{"id":2,"vote_value":"538495","ballot_box":4,"serial_number":23456,"race_id":2}]
