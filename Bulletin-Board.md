@@ -115,7 +115,7 @@ Response:
 ```
 
 # Sending and retrieving ZKP
-ZKP process: 
+ZKP process: %n
 1. party_id i performs:
 1.2. Retrieve all votes (or votes per race - TBD).
 1.3. Calculate zkp for a vote (vote_id x).
