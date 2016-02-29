@@ -122,6 +122,7 @@ ZKP process:
   4. Publish the calculated zkp of vote_id x to the BB with other relevant information (see example).
 
 Each party repeats steps 3-4 for each vote in the BB.
+Make sure that the vote_id sent in publishZKP is the same vote_id as recieved from getBBVotes. This way we assure that each vote has n zkps (n parties).
 
 
 Example of posting ZKP to the BB:
