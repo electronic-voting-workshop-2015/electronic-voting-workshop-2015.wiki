@@ -113,3 +113,28 @@ $ wget -q  -O- http://localhost:4567/getBBVotes/2
 Response:
 [{"vote_id":2,"vote_value":"538495","ballot_box":4,"serial_number":23456,"race_id":2}]
 ```
+
+# Sending and retrieving ZKP
+ZKP process: 
+1. party_id i performs:
+1.2. Retrieve all votes (or votes per race - TBD).
+1.3. Calculate zkp for a vote (vote_id x).
+1.4. Publish the calculated zkp of vote_id x to the BB with other relevant information (see example).
+Each party repeats steps 1.2-1.4 for each vote in the BB.
+
+
+Example of posting ZKP to the BB:
+
+```
+To send zkp of vote_id 32, race_id 3 (get this info from getBBVotes response), by party_id 4, do this:
+
+$ wget -q --header "Content-Type: application/json" --post-data='{"vote_id": 32, "race_id": 3, "party_id": 4, zkp: "this is a proof", "signature": "ekjfkjansfads"}'  -O- http://localhost:4567/publishZKP
+```
+
+Example of retrieving ZKP from the BB: (for decryption process)
+```
+$ wget -q  -O- http://localhost:4567/getZKP
+
+Response:
+[{"vote_id":32,"party_id":1 ,"race_id":3, "zkp":"zkp1"},{"vote_id":32,"party_id":2,"race_id":3,"zkp":"zkp2"}]
+```
