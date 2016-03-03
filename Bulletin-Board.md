@@ -16,7 +16,7 @@ $ sudo apt-get install libmysqlclient-dev
 Then
 
 ```
-$ sudo gen install bundle
+$ sudo gem install bundle
 ```
 
 and after that
