@@ -17,6 +17,7 @@ Then
 
 ```
 $ sudo gem install bundle
+$ sudo apt-get install ruby1.9.1-dev
 ```
 
 and after that
