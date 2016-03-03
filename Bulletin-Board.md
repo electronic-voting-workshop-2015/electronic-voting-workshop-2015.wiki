@@ -30,7 +30,7 @@ This will install all the ruby libraries we need.
 
 
 ## Creating the Database
-For the web-app to work, it needs a database. Install mysql server:
+For the web-app to work, it needs a database. Install mysql server: (when prompting for password, leave as empty)
 
 ```
 $ sudo apt-get install mysql-server
