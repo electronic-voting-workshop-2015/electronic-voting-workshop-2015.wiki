@@ -39,8 +39,8 @@ On Linux: verify python 3 is installed by entering python3 on the command line (
 Download to a local directory the files from the ThresholdCryptography folder - can be done using git:
 git clone https://github.com/electronic-voting-workshop-2015/electronic-voting-workshop-2015.git
 
-Optional: install gmpy2 library to improve performance: <br/>
-On Windows: install appropriate version of gmpy2 from https://code.google.com/archive/p/gmpy/downloads
+Optional: install gmpy2 library to improve performance:
+On Windows: install appropriate version of gmpy2 from https://code.google.com/archive/p/gmpy/downloads <br/>
 On Linux: install using: sudo apt-get install python3-gmpy2
 
 ## Running as a party of the threshold system
