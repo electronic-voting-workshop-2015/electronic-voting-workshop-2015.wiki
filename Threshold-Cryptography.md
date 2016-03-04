@@ -41,6 +41,6 @@ git clone https://github.com/electronic-voting-workshop-2015/electronic-voting-w
 
 Optional: install gmpy2 library to improve performance: <br/>
 On Windows: install appropriate version of gmpy2 from https://code.google.com/archive/p/gmpy/downloads <br/>
-On Linux: 
+On Linux: install using: sudo apt-get install python3-gmpy2
 
 ## Running as a party of the threshold system
