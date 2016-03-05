@@ -14,6 +14,9 @@ $ make
 ```
 
 this will install lots of stuff, setup the database and make everything work.
+NOTE: the `make` installs `mysql-server`, and it will ask you to set the MySQL `root` password. Since this is just a toy project, we use an empty password so that it will be easy to work with. So go ahead and just press ENTER when asked. 
+
+Of course, in a real project, you would want to setup a serious root password for your database.
 
 ## Environment Variables
 Before working with the bulletin board you must always run, from the `bulletinboard` directory
