@@ -138,7 +138,7 @@ The two big integers will be returned like so:
 ## Getting the voting public key (encrypt votes with this key)
 
 ```
-$ wget -q  -O- http://localhost:4567/getZKP
+$ wget -q  -O- http://localhost:4567/retrieveVotingPublicKey
 
 Response:
 [{content: "public_key"}]
