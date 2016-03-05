@@ -113,3 +113,19 @@ $ wget -q  -O- http://localhost:4567/getZKP
 Response:
 [{"vote_id":32,"party_id":1 ,"race_id":3, "zkp":"zkp1"},{"vote_id":32,"party_id":2,"race_id":3,"zkp":"zkp2"}]
 ```
+
+
+# Getting the Public Key for a Given Party
+
+Use a GET request to `/getPublicKey` with the `party_id` in the query string, e.g.:
+
+```
+$ wget -q --header "Content-Type: application/json"  -O- "http://localhost:4567/getPublicKey?party_id=10"
+```
+
+The two big integers will be returned like so:
+```
+{"party_id":10,"first":11,"second":12}
+```
+
+
