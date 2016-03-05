@@ -49,9 +49,10 @@ $ rake run
 this will launch a webserver listening on port 4567
 
 
-# Sending some POST and GET requests using Wget
+# Supported APIs
 
-Here's a small example of publishing commits and then retrieving the data:
+## Publishing Commitments and Messages
+Here's a small example of publishing commitments and then retrieving the data. We publish using `POST` and retrieve things using `GET`.
 
 ```
 $ wget -q --header "Content-Type: application/json" --post-data='{"content":{"party_id":5,"t":7,"[b]-1[\b]commitment":[56,88]}}'  -O- http://localhost:4567/publishCommitment
@@ -62,7 +63,10 @@ $ wget -q  -O- http://localhost:4567/retrieveCommitment
 [{"party_id":5,"t":7,"commitment":[56,88]},{"party_id":8,"t":17,"commitment":[40,90]}]
 ```
 
-# Sending and retrieving votes
+Publishing messages is exactly the same, just use `Message` instead of `Commitment`.
+The same goes for publishing `Complaint`s.
+
+## Sending and retrieving votes
 
 Example of posting votes to the BB:
 
@@ -115,7 +119,7 @@ Response:
 ```
 
 
-# Getting the Public Key for a Given Party
+## Getting the Public Key for a Given Party
 
 Use a GET request to `/getPublicKey` with the `party_id` in the query string, e.g.:
 
@@ -127,5 +131,3 @@ The two big integers will be returned like so:
 ```
 {"party_id":10,"first":11,"second":12}
 ```
-
-
