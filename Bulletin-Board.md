@@ -75,7 +75,8 @@ To send 3 votes "123456", "538495", "4562" (3 races) from ballot_box 10 and seri
 
 $ wget -q --header "Content-Type: application/json" --post-data='{"ballot_box": 10, "SerialNumber": 23456, "votes": [ {"vote_value": "123456"}, {"vote_value": "538495"}, {"vote_value": "4562"}], "signature": "ekjfkjansfads"}'  -O- http://localhost:4567/sendVote
 ```
-Note that the value of signature (ekjfkjansfads) should be the result of signing the array of votes (execute the provided signature function on this: "[{"vote_value": "123456"}, {"vote_value": "538495"}, {"vote_value": "4562"}]"
+**Note** that the value of signature (ekjfkjansfads) should be the result of signing the array of votes (execute the provided signature function on this: "[{"vote_value": "123456"}, {"vote_value": "538495"}, {"vote_value": "4562"}]"
+
 
 Example of retrieving the votes:
 ```
@@ -101,6 +102,7 @@ ZKP process:
 
 Each party repeats steps 3-4 for each vote in the BB.
 Make sure that the vote_id sent in publishZKP is the same vote_id as recieved from getBBVotes. This way we assure that each vote has n zkps (n parties).
+The signature value is the result of executing the provided Sign function on the calculated zkp value.
 
 
 Example of posting ZKP to the BB:
