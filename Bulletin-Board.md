@@ -7,55 +7,22 @@ We use MySQL as our database, which is located on the same machine as the web-ap
 
 First go to the `bulletinboard` directory. 
 You need a working Ruby installation. New linux distributions have one already installed.
-You also need to install the MySQL development files. In Ubuntu this means
+Now, from the `bulletinboard` directory, run
 
 ```
-$ sudo apt-get install libmysqlclient-dev
+$ make
 ```
 
-Then
+this will install lots of stuff, setup the database and make everything work.
+
+## Environment Variables
+Before working with the bulletin board you must always run, from the `bulletinboard` directory
 
 ```
-$ sudo gem install bundle
-$ sudo apt-get install ruby1.9.1-dev
+$ source env.sh
 ```
 
-and after that
-
-```
-$ bundle install
-```
-
-This will install all the ruby libraries we need.
-
-
-## Creating the Database
-For the web-app to work, it needs a database. Install mysql server: (when prompting for password, leave as empty)
-
-```
-$ sudo apt-get install mysql-server
-```
-
-then 
-
-```
-$ rake setup_mysql_first_time
-```
-
-to setup permissions.
-
-To create the database properly
-
-```
-$ rake db:create
-$ rake db:setup
-```
-
-Do this again for the TEST environment:
-```
-$ RACK_ENV=test rake db:create
-$ RACK_ENV=test rake db:setup
-```
+This sets up some environment variables that Ruby needs.
 
 ## Running tests
 
