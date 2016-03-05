@@ -87,7 +87,7 @@ Response:
 [{"vote_id":2,"vote_value":"538495","ballot_box":4,"serial_number":23456,"race_id":2}]
 ```
 
-# Sending and retrieving ZKP
+# Sending and retrieving ZKP (for Threshold)
 ZKP process:
   1. party_id i performs:
   2. Retrieve all votes (or votes per race - TBD).
