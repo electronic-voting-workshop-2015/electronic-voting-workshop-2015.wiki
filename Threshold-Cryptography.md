@@ -11,7 +11,7 @@ The code is written in Python, and is in the ThresholdCryptography folder: https
     1.	Group 
     2.	g - Group generator
     3.	n – number of parties
-    4.	p – threshold
+    4.	t – threshold
     5.	party id – number from 0 to n-1
 2.	each party randomly chooses it’s secret
 3.	each party publishes commitments to the BB – g to the power of the secrets
