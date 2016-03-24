@@ -40,18 +40,23 @@ $ rake test
 This will run our unit tests.
 
 ## Running the Web App
-like so
+The app runs in two modes, _secure_ and _insecure_. The difference is that in _secure_ mode, the app will verify signatures, and in _insecure_ mode, it will not. You may find it easier, for development purposes, to work insecurely. To run insecurely use
+
+```
+$ BB_INSECURE= rake run
+```
+
+To run in secure mode use simply
 
 ```
 $ rake run
 ```
 
-this will launch a webserver listening on port 4567
-
+Either way, this will launch a webserver listening on port 4567.
 
 # Supported APIs
 
-## Publishing Commitments/Messages/Complaints
+## Publishing Commitments/Complaints
 Here's a small example of publishing commitments and then retrieving the data. We publish using `POST` and retrieve things using `GET`.
 
 ```
@@ -65,6 +70,17 @@ $ wget -q  -O- http://localhost:4567/retrieveCommitment
 
 Publishing messages is exactly the same, just use `Message` instead of `Commitment`.
 The same goes for publishing `Complaint`s.
+
+## Publishing Messages
+
+POST to use the `/publishMessage` url, with JSON data in the following format:
+
+```json
+{"party_id":10,"recepient_id":20,"message":"arbitrary-data-here","signature":"signature-here"}
+```
+
+you can retrieve messages for a given recepient with a GET request to `/retrieveMessage?recepient_id=ID`.
+
 
 ## Sending and retrieving votes
 
