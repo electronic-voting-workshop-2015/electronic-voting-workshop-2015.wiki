@@ -56,7 +56,7 @@ Either way, this will launch a webserver listening on port 4567.
 
 # Supported APIs
 
-## Publishing Commitments/Complaints
+## Publishing Commitments/Complaints/ParametersFile
 Here's a small example of publishing commitments and then retrieving the data. We publish using `POST` and retrieve things using `GET`.
 
 ```
