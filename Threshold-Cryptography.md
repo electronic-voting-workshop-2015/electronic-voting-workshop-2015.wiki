@@ -21,15 +21,16 @@ The code is written in Python, and is in the ThresholdCryptography folder: https
 7.	if message is valid, each party publishes commitment of single value of polynomial to the BB
 8.	for the rest of the day, votes are encrypted using the voting public key. Parties must keep the secret value of the polynomial safe and secure.
 9.	Voting ends. The BB contains many encrypted messages, each message is a pair of group members (c, d)
-10.	Each party publishes to the BB a commitment and a ZKP for every message
-11.	For every message, the BB verifies at least t parties have a valid commitment and ZKP, and for each message the BB computes the decrypted message using a set of t commitments
+10.	The mixnet reads the encrypted votes, mixes them internally, and publishes the mixed votes back to the BB
+11.	Each party publishes to the BB a commitment and a ZKP for every message
+12.	For every message, the BB verifies at least t parties have a valid commitment and ZKP, and for each message the BB computes the decrypted message using a set of t commitments
 
 # Notes
 1.	Steps 1-7 should take very little time because it’s O(n) (number of parties)
 2.	Voting can only begin after step 7, when there are at least t published commitments
 3.	Each party must keep a single group member as a safe secret for the duration of the voting.
-4.	Step 10 can take a long time – it’s O(number of votes) for every party . Can be done in parallel. It’s best that each party send all its data at once to the BB.
-5.	Step 11 can take a long time - it’s O(n * number of votes), but the computation only happens locally on the BB.
+4.	Step 11 can take a long time – it’s O(number of votes) for every party . Can be done in parallel. It’s best that each party send all its data at once to the BB.
+5.	Step 12 can take a long time - it’s O(n * number of votes), but the computation only happens locally on the BB.
 
 # Instructions
 ## Setting up
