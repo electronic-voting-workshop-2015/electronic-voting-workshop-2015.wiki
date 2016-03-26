@@ -46,6 +46,6 @@ On Linux: install using: sudo apt-get install python3-gmpy2
 
 ## Running as a party of the threshold system
 After the system parameters are initialized and the private keys are assigned, each party runs the following command:
-,,,
+```
 python3 ThresholdCryptography/main.py phase1
-,,,
+```
