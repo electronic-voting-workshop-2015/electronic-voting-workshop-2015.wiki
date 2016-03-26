@@ -159,3 +159,15 @@ $ wget -q  -O- http://localhost:4567/retrieveVotingPublicKey
 Response:
 [{content: "public_key"}]
 ```
+
+## Formats to send to the BB
+
+Represent a group member as a byte array by concatenating the x coordinate and the y coordinate, x first, nothing in between. Each number will be unsigned little endian and will be trailed by zeros such that the size of the array will be exactly (32) * 2 bytes.
+Representing a byte array as a string will be made by encoding the byte array to standard Base64 and encoding the base64 array to utf8:
+
+```
+        byte[] base64 = base64Encoder.encode(myArray);
+        String utf8 = new String(base64, "UTF-8");
+```
+
+        
