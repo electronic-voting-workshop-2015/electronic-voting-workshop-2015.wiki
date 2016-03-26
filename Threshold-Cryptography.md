@@ -44,8 +44,30 @@ Optional: install gmpy2 library to improve performance:
 On Windows: install appropriate version of gmpy2 from https://code.google.com/archive/p/gmpy/downloads <br/>
 On Linux: install using: sudo apt-get install python3-gmpy2
 
-## Running as a party of the threshold system
-After the system parameters are initialized and the private keys are assigned, each party runs the following command:
+## phase 1
+After the system parameters are initialized and the roles and private keys are assigned, each threshold party runs the following command:
 ```
 python3 ThresholdCryptography/main.py phase1
 ```
+
+After every party completed the command successfully, the following command should be run on the BB:
+```
+python3 ThresholdCryptography/main.py compute_voting_public_key
+```
+On any error during this phase, restart phase 1.
+After this phase completed successfully, voting can begin.
+
+## phase 2
+After voting ends, the mixnet team performs mixing of votes on the BB.
+After mixing, each threshold party runs the following command:
+```
+python3 ThresholdCryptography/main.py phase2
+```
+
+## phase 3
+After phase 2 completed successfully, the following command should be run on the BB:
+```
+python3 ThresholdCryptography/main.py phase3
+```
+The command should print the results in an un-friendly format, and output a file named result.txt
+TBD: parsing the result.txt file and printing friendly result
