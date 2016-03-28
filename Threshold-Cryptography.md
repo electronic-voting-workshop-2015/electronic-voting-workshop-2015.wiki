@@ -69,5 +69,5 @@ After phase 2 completed successfully, the following command should be run on the
 ```
 python3 ThresholdCryptography/main.py phase3
 ```
-The command should print the results in an un-friendly format, and output a file named result.txt
+The command should print the results in an un-friendly format, and output a file named result.json
 TBD: parsing the result.txt file and printing friendly result
