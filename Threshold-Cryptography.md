@@ -45,9 +45,9 @@ On Windows: install appropriate version of gmpy2 from https://code.google.com/ar
 On Linux: install using: sudo apt-get install python3-gmpy2
 
 ## phase 1
-After the system parameters are initialized and the roles and private keys are assigned, each threshold party runs the following command:
+After the system parameters are initialized and the roles and private keys are assigned, each threshold party runs the following command (use python3 on Linux):
 ```
-python3 ThresholdCryptography/main.py phase1
+python ThresholdCryptography/main.py phase1
 ```
 
 After every party completed the command successfully, the following command should be run on the BB:
@@ -61,7 +61,7 @@ After this phase completed successfully, voting can begin.
 After voting ends, the mixnet team performs mixing of votes on the BB.
 After mixing, each threshold party runs the following command:
 ```
-python3 ThresholdCryptography/main.py phase2
+python ThresholdCryptography/main.py phase2
 ```
 
 ## phase 3
