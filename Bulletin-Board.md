@@ -45,6 +45,7 @@ The app runs in two modes, _secure_ and _insecure_. The difference is that in _s
 ```
 $ BB_INSECURE= rake run
 ```
+(Votes will always be verified with a signature, even in Insecure mode)
 
 To run in secure mode use simply
 
