@@ -92,7 +92,7 @@ To send 3 votes "123456", "538495", "4562" (3 races) from ballot_box 10 and seri
 
 $ wget -q --header "Content-Type: application/json" --post-data='{"ballot_box": 10, "serial_number": "23456", "votes": [ {"vote_value": "123456"}, {"vote_value": "538495"}, {"vote_value": "4562"}], "signature": "ekjfkjansfads", "qr": "sdfqwuibmvxsdf"}'  -O- http://localhost:4567/sendVote
 ```
-**Note** that the value of signature (ekjfkjansfads) should be the result of signing the first vote in the array (execute the provided signature function on this: "{"vote_value": "123456"}".
+**Note** that the value of signature (ekjfkjansfads) should be the result of signing the first vote in the array (execute the provided signature function on this: "123456".
 **Note** that the values of "vote_value" and the value of "signature" must all be converted to base64 format before sending to the server.
 
 
